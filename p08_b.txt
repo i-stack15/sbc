@@ -50,6 +50,12 @@ mkdir -p /root/Desktop
 cd /root/Desktop
 git clone https://github.com/CiscoCXSecurity/bbqsql.git
 cd bbqsql
+uv venv --python 3.12 venv312
+source venv312/bin/activate
+python -m ensurepip --upgrade
+python -m pip install --upgrade pip setuptools wheel
+python -m pip install .
+bbqsql
 
 Description:
 BBQSQL is a blind SQL Injection framework written in Python. It is useful for attacking
