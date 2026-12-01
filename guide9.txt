@@ -1,18 +1,12 @@
-PRACTICAL NO. 9
-WIRELESS HACKING AND COUNTERMEASURES
-============================================================
 
-This guide lists every detail file that belongs to Practical 9.
-Each entry shows: practical part number, file name and the topic(s) inside it.
 
-------------------------------------------------------------
+
 PART 9: Use Aircrack-ng Suite for Wireless Hacking and Countermeasures
-------------------------------------------------------------
+
 
 Practical part 9.1
   File  : p09.txt
   Topic : Topic 1 of Part 9
           1. Aircrack-ng Suite (with Cupp wordlist generation)
 
-============================================================
-Total files for Practical 9: 1
+

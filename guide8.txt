@@ -1,29 +1,23 @@
-PRACTICAL NO. 8
-WEB APPLICATION PROTECTION AND SQL INJECTION
-============================================================
 
-This guide lists every detail file that belongs to Practical 8.
-Each entry shows: practical part number, file name and the topic(s) inside it.
 
-------------------------------------------------------------
+
 PART 8(A): Protect the Web Application Using dotDefender
-------------------------------------------------------------
 
-Practical part 8.1
+
+ part 8.1
   File  : p08_a.txt
   Topic : Topic 1 of Part 8(A)
           1. dotDefender
 
-------------------------------------------------------------
-PART 8(B): Demonstrate the Following Tools to Perform SQL Injection
-------------------------------------------------------------
 
-Practical part 8.2
+PART 8(B): Demonstrate the Following Tools to Perform SQL Injection
+
+
+ part 8.2
   File  : p08_b.txt
   Topic : Topics 1-3 of Part 8(B)
           1. Tyrant SQL
           2. Havij
           3. BBQSQL
 
-============================================================
-Total files for Practical 8: 2
+
