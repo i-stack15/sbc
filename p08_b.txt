@@ -1,0 +1,59 @@
+PRACTICAL NO. 8 (B)
+
+PART B: DEMONSTRATE THE FOLLOWING TOOLS TO PERFORM SQL INJECTION
+
+Aim:
+To study SQL Injection tools and understand how they identify and exploit SQL Injection
+vulnerabilities in authorised web applications.
+
+1. Tyrant SQL
+
+Description:
+Tyrant SQL is a cross-platform tool based on Havij; it provides a graphical user interface
+(GUI) version of Sqlmap for performing SQL Injection testing.
+
+Steps:
+1. Open Tyrant SQL on the authorised test system.
+2. Enter the URL of your own test web application that contains a parameter to test.
+3. Configure the required scan and injection options.
+4. Start the scan.
+5. Observe how Tyrant SQL identifies injectable parameters.
+6. Review the database information retrieved during the test.
+
+
+2. Havij
+
+Description:
+Havij is an automated SQL Injection tool that helps penetration testers find and exploit
+SQL Injection vulnerabilities on a web page.
+
+Steps:
+1. Open Havij on the authorised test system.
+2. Enter the target URL of your own test web application.
+3. Click Analyze to detect injectable parameters.
+4. Select the database type if prompted.
+5. Use the available options to enumerate databases, tables and columns.
+6. Review the information retrieved by the tool.
+
+
+3. BBQSQL
+
+Description:
+BBQSQL is a blind SQL Injection framework written in Python. It is useful for attacking
+tricky SQL Injection vulnerabilities and is semi-automatic, allowing considerable
+customisation for findings that are hard to trigger. The tool is database-agnostic,
+versatile, provides an intuitive UI, and uses Python gevent to make testing fast.
+
+Steps:
+1. Open a terminal and start BBQSQL on the authorised test system.
+2. Configure the target request and the injectable parameter for your own test application.
+3. Configure the comparison technique (e.g. response content or timing) used to infer
+   blind SQL Injection results.
+4. Start the attack.
+5. Observe how BBQSQL infers database information through blind injection techniques.
+6. Review the extracted data.
+
+Result:
+Tyrant SQL, Havij and BBQSQL were studied to understand how automated and semi-automated
+SQL Injection tools identify and exploit SQL Injection vulnerabilities in an authorised
+test web application.

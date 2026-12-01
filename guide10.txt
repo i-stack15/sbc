@@ -1,0 +1,21 @@
+PRACTICAL NO. 10
+CRYPTOGRAPHY
+============================================================
+
+This guide lists every detail file that belongs to Practical 10.
+Each entry shows: practical part number, file name and the topic(s) inside it.
+
+------------------------------------------------------------
+PART 10: Use the Following Tools for Cryptography
+------------------------------------------------------------
+
+Practical part 10.1
+  File  : p10.txt
+  Topic : Topics 1-4 of Part 10
+          1. HashCalc
+          2. Advanced Encryption Package
+          3. TrueCrypt
+          4. CrypTool
+
+============================================================
+Total files for Practical 10: 1

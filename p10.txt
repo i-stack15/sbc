@@ -1,0 +1,93 @@
+PRACTICAL NO. 10
+
+USE THE FOLLOWING TOOLS FOR CRYPTOGRAPHY
+
+Aim:
+To study cryptographic tools used for hashing, file encryption, disk encryption and
+learning cryptographic concepts.
+
+1. HashCalc
+
+Description:
+HashCalc is a utility used to calculate hash values (such as MD5) for files and text
+strings. It helps demonstrate how hash functions work and how even a small change in
+input produces a completely different hash value.
+
+Steps:
+1. Open the HashCalc tool.
+2. Create a new file with some sample content.
+3. Select Data Format as "File" and upload the sample file.
+4. Select the required hashing algorithm (for example MD5) and click Calculate.
+5. Note the calculated hash value for the file.
+6. Select Data Format as "Text String" and enter a sample string, for example
+   "IPSpecialist...", then calculate its MD5 value.
+7. Change the case of a single character in the text string (for example
+   "IPspecialist...") and calculate the MD5 value again.
+8. Compare the two hash values and observe that even a single-character change produces
+   a completely different hash.
+
+
+2. Advanced Encryption Package
+
+Description:
+Advanced Encryption Package is a file encryption tool used to encrypt and decrypt files
+using a chosen algorithm and password, so that files can be shared or stored securely.
+
+Steps:
+1. Download and install Advanced Encryption Package on the authorised lab system
+   (versions such as 2014 or 2017 may be used for compatibility with different Windows
+   versions).
+2. Select the file you want to encrypt.
+3. Set a password for the encryption.
+4. Select the required encryption algorithm.
+5. Click Encrypt and compare the encrypted file with the original file.
+6. Transfer the encrypted file to another authorised system, if required.
+7. Open Advanced Encryption Package on that system and select the file to decrypt.
+8. Enter the correct password.
+9. Verify that the file has been successfully decrypted and matches the original.
+
+
+3. TrueCrypt
+
+Description:
+TrueCrypt is a disk encryption tool that secures disk partitions and files on a Windows
+computer. It protects data from unauthorised access in situations where a device could
+be accessed by other people, such as in an office, while travelling, or at home.
+
+Steps:
+1. Open TrueCrypt on the authorised lab system.
+2. Choose to create a standard TrueCrypt volume (the default option) and proceed through
+   the initial screens.
+3. Click Select File and browse to a location (not inside a cloud-sync folder such as
+   Dropbox) to create the new encrypted container, giving it any file name you choose.
+4. Proceed through the encryption options screen, changing the encryption or hash
+   algorithm only if required.
+5. Select the volume size for the container (a few hundred megabytes is sufficient for
+   a lab test).
+6. Enter a strong password (ideally 24+ characters using upper- and lower-case letters,
+   numbers and special characters; the maximum TrueCrypt password length is 64
+   characters).
+7. Select the volume format: NTFS if the volume will only be used on Windows systems, or
+   FAT for cross-platform use.
+8. Move the mouse around as prompted to generate randomness, then click Format to create
+   the new TrueCrypt volume.
+9. Mount the new volume and verify that files can be stored inside it securely.
+
+
+4. CrypTool
+
+Description:
+CrypTool is a free e-learning tool used to illustrate cryptographic concepts. It allows
+users to try out various encryption and decryption algorithms in a hands-on manner.
+
+Steps:
+1. Open CrypTool on the authorised lab system.
+2. Explore the available cryptographic algorithms (classical and modern ciphers).
+3. Select a sample encryption algorithm and encrypt a sample text.
+4. Decrypt the resulting ciphertext and verify that the original text is recovered.
+5. Use CrypTool's visualisation and analysis features to study how the chosen algorithm
+   works.
+
+Result:
+HashCalc, Advanced Encryption Package, TrueCrypt and CrypTool were used to study hashing,
+file encryption, disk encryption and general cryptographic concepts.
