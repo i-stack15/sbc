@@ -1,0 +1,22 @@
+PART C: USING BURP SUITE TO INSPECT AND MODIFY TRAFFIC BETWEEN THE BROWSER AND TARGET APPLICATION
+
+Description:
+Burp Suite is a web application security testing tool. It can intercept HTTP requests and responses between a browser and a web server. It allows security testers to inspect and modify traffic to identify vulnerabilities in authorized web applications.
+
+Steps:
+1. Open Burp Suite.
+2. Select the temporary project option, if prompted.
+3. Start Burp Suite with the default configuration.
+4. Open the Proxy section.
+5. Open the browser provided by Burp Suite.
+6. Visit your own local test web application.
+7. Enable interception in the Proxy section.
+8. Perform an action on the test application, such as submitting a dummy form.
+9. Observe the intercepted HTTP request.
+10. Examine request details such as the method, URL, headers and parameters.
+11. Forward the request to the test application.
+12. Observe the server response.
+13. Study how request and response data can be inspected or modified in an authorized test environment.
+
+Result:
+Successfully used Burp Suite to intercept, inspect and modify HTTP traffic between a browser and a test web application.

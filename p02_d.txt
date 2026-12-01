@@ -1,0 +1,68 @@
+PART D: USE SCANNING TOOLS FOR MOBILE
+
+Description:
+Mobile network scanning applications help discover devices connected to a network and provide information about network connections and available services.
+
+1. NETWORK SCANNER
+
+Description:
+Network Scanner is a mobile network scanning application used to discover devices connected to a network.
+
+Steps:
+1. Install and open Network Scanner.
+2. Connect the mobile device to your own Wi-Fi network.
+3. Start the network scan.
+4. View the discovered devices.
+5. Examine the available device and network information.
+
+Result:
+Successfully scanned the network using Network Scanner.
+
+
+2. FING – NETWORK TOOL
+
+Description:
+Fing is a network utility application used to discover devices connected to a network and view their network information.
+
+Steps:
+1. Install and open Fing.
+2. Connect to your own Wi-Fi network.
+3. Start scanning the network.
+4. View the list of connected devices.
+5. Examine the available device details.
+
+Result:
+Successfully discovered network devices using Fing.
+
+
+3. NETWORK DISCOVERY TOOL
+
+Description:
+Network Discovery Tool is used to identify devices connected to a network and display information about the discovered devices.
+
+Steps:
+1. Install and open Network Discovery Tool.
+2. Connect to your own network.
+3. Start the discovery process.
+4. View the discovered network devices.
+5. Examine the available network information.
+
+Result:
+Successfully discovered devices using Network Discovery Tool.
+
+
+4. PORT DROID TOOL
+
+Description:
+PortDroid is a mobile network utility application that provides network discovery and port-scanning features.
+
+Steps:
+1. Install and open PortDroid.
+2. Connect to your own network.
+3. Select the required network scanning feature.
+4. Enter the IP address of your own test device.
+5. Start the scan.
+6. View the available scan results.
+
+Result:
+Successfully studied network scanning using PortDroid.

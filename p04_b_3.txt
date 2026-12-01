@@ -1,0 +1,42 @@
+NO. 4 (B)
+
+To perform system hacking using the following tools.
+
+[File 3 of 3 - Topics 9 to 10 of 10]
+
+9. CLEARING AUDIT POLICIES
+
+Audit policies in Windows control the recording of security-related activities such as system events and account logons. They help administrators monitor user activities and detect suspicious events.
+
+Step 1: Open Command Prompt as Administrator.
+Step 2: View the available audit policy options.
+Step 3: Study the System and Account Logon audit categories.
+Step 4: Examine the current audit policy configuration.
+Step 5: Understand the security importance of maintaining audit policies.
+
+NOTE: Do not disable or clear audit policies on a real system without explicit administrative approval.
+
+
+10. CLEARING LOGS
+
+System logs contain important information about system activities, errors, user actions and security events. Kali Linux stores many system log files in the /var/log directory. These logs help administrators troubleshoot problems and investigate security incidents.
+
+Step 1: Open the Kali Linux terminal.
+Step 2: Navigate to the /var directory.
+Step 3: Open the log directory:
+
+        cd /var/log
+
+Step 4: List the available log files:
+
+        ls -l
+
+Step 5: Examine the available log files.
+Step 6: Understand the importance of preserving logs for security monitoring and investigation.
+
+NOTE: Do not delete security logs or erase audit records. Preserve logs during security investigations.
+
+
+RESULT:
+
+Studied the functions and security applications of different system hacking tools, including password analysis, NTFS Alternate Data Streams, steganography, mobile monitoring and system auditing.

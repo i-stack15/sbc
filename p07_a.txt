@@ -1,0 +1,19 @@
+PART A: PERFORM WEB APP SCANNING USING OWASP ZED ATTACK PROXY (ZAP)
+
+Description:
+OWASP Zed Attack Proxy (ZAP) is a free, open-source penetration-testing tool maintained by OWASP. It is designed for testing web applications and identifying security vulnerabilities.
+
+Steps:
+1. Start OWASP ZAP.
+2. Click the Quick Start tab in the Workspace Window.
+3. Click the Automated Scan button.
+4. Enter the full URL of your own test web application in the URL to attack field.
+5. Click the Attack button.
+6. ZAP will crawl the web application using its spider.
+7. It will passively scan the discovered pages.
+8. ZAP will perform active scanning on the discovered pages and parameters.
+9. View the scanning results and identified alerts.
+10. Examine the vulnerabilities and their recommended solutions.
+
+Result:
+Successfully scanned a test web application using OWASP ZAP and viewed the identified security issues.

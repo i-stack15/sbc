@@ -1,0 +1,37 @@
+(A)
+
+To use Wireshark to sniff the network.
+
+1. WIRESHARK
+
+Wireshark is a free, GUI-based network protocol analyser used to capture and examine network packets. It helps users monitor live network traffic, analyse protocols such as TCP, UDP, DNS and HTTP, and troubleshoot network communication.
+
+Step 1: Open Wireshark.
+
+Step 2: Under the Capture section, select Interface List or click the Interfaces button.
+
+Step 3: Select the network adapter (wired or wireless) currently being used.
+
+Step 4: Click Start to begin capturing network traffic.
+
+Step 5: Open a web browser and visit a few websites to generate network traffic.
+
+Step 6: Observe the captured packets in the Wireshark window.
+
+Step 7: Allow the capture to run for a few minutes and click Stop.
+
+Step 8: To filter HTTP traffic, type the following in the filter toolbar:
+
+        http
+
+Step 9: Click Apply to display only HTTP packets.
+
+Step 10: Select an HTTP request packet and expand the Hypertext Transfer Protocol section.
+
+Step 11: Observe details such as GET request, Host, User-Agent, Accept and Cookie.
+
+Step 12: Select the corresponding HTTP response packet and observe details such as Cache-Control, Content-Type and Server.
+
+RESULT:
+
+Network traffic was captured and analysed using Wireshark. Different packets and HTTP request and response details were examined.

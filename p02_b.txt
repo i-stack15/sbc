@@ -1,0 +1,68 @@
+PART B: PERFORM NETWORK DISCOVERY USING THE FOLLOWING TOOLS
+
+1. SOLARWINDS NETWORK TOPOLOGY MAPPER
+
+Description:
+SolarWinds Network Topology Mapper (NTM) is a network discovery tool that identifies network nodes and connections. It displays them in graphical network maps with customizable icons.
+
+Steps:
+1. Open SolarWinds Network Topology Mapper.
+2. Start a network discovery scan on an authorized network.
+3. Select the required discovery settings.
+4. Run the discovery process.
+5. View the discovered network nodes and their connections.
+6. Examine the generated network topology map.
+
+Result:
+Successfully discovered and viewed network devices and connections using SolarWinds Network Topology Mapper.
+
+
+2. OPMANAGER
+
+Description:
+OpManager is a network monitoring tool that provides fault and performance management. It supports monitoring of WAN links, routers, switches, VoIP devices and servers.
+
+Steps:
+1. Open OpManager.
+2. Configure the authorized network or devices to be monitored.
+3. Start the network discovery process.
+4. View the discovered devices.
+5. Monitor device status and network performance.
+6. Check the fault and performance information.
+
+Result:
+Successfully discovered and monitored network devices using OpManager.
+
+
+3. NETWORKVIEW
+
+Description:
+NetworkView is a network visualization tool used for discovering and monitoring multi-vendor IP networks. It uses methods such as ICMP, DNS, NetBIOS, SNMP and LLDP to discover devices and generate graphical representations of logical and physical network structures.
+
+Steps:
+1. Open NetworkView.
+2. Enter the network range to be discovered.
+3. Configure the required discovery methods.
+4. Start the network discovery process.
+5. View the discovered network devices.
+6. Examine the generated logical and physical network maps.
+
+Result:
+Successfully discovered network devices and viewed their graphical representation using NetworkView.
+
+
+4. LANSTATE PRO
+
+Description:
+LANState Pro is a network topology mapping and host monitoring tool. It displays network devices on a graphical map and helps monitor service availability and manage devices.
+
+Steps:
+1. Open LANState Pro.
+2. Configure the network range for discovery.
+3. Start the network scanning process.
+4. View the discovered computers, servers and other devices.
+5. Examine the graphical network map.
+6. Check device and service availability.
+
+Result:
+Successfully discovered and monitored network devices using LANState Pro.

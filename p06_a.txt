@@ -1,0 +1,21 @@
+PART A: USE SOCIAL ENGINEERING TOOLKIT ON KALI LINUX TO PERFORM SOCIAL ENGINEERING
+
+Description:
+Social Engineering Toolkit (SET) is a penetration-testing tool available in Kali Linux. It is used to study social engineering techniques, including website cloning and phishing risks. It helps security professionals understand how attackers may trick users into entering sensitive information on fake websites.
+
+Steps:
+1. Open Kali Linux.
+2. Go to Applications.
+3. Select Social Engineering Tools.
+4. Open Social Engineering Toolkit.
+5. Enter Y to proceed.
+6. Select Social Engineering Attacks from the menu.
+7. Study the Website Attack Vectors option.
+8. Examine the Credentials Harvester and Site Cloner options.
+9. Study how a cloned website can be used to imitate a legitimate login page.
+10. Use only an authorized training environment and a dummy login page.
+11. Observe how users can identify suspicious URLs and fake login pages.
+12. Review the security risks and prevention methods.
+
+Result:
+Successfully studied the Social Engineering Toolkit and understood website cloning and phishing risks.

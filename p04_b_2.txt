@@ -1,0 +1,80 @@
+NO. 4 (B)
+
+To perform system hacking using the following tools.
+
+[File 2 of 3 - Topics 5 to 8 of 10]
+
+5. NTFS STREAM MANIPULATION
+
+mkdir C:\ADS-Lab2
+cd /d C:\ADS-Lab2
+echo This is a normal text file > note.txt
+echo This is harmless test data > note.txt:secret.txt
+mklink game.txt note.txt:secret.txt
+dir /r
+type note.txt
+notepad note.txt:secret.txt
+
+NTFS is a file system used by Windows. It supports Alternate Data Streams (ADS), which allow additional data to be associated with an existing file. These streams are not normally visible through standard file browsing and can be misused to hide information.
+
+Step 1: Open Windows Command Prompt.
+Step 2: Create a sample text file:
+
+        echo This is file no 1 > file_1.txt
+
+Step 3: Create an alternate data stream containing sample text:
+
+        echo This is hidden sample text > file_1.txt:secret.txt
+
+Step 4: Open the alternate data stream using Notepad:
+
+        notepad file_1.txt:secret.txt
+
+Step 5: Observe the contents of the alternate data stream.
+Step 6: Understand how ADS can be misused to conceal information.
+
+
+6. ADS SPY
+
+ADS Spy is a utility used to detect Alternate Data Streams in NTFS file systems. It helps identify hidden data associated with files and allows users to examine suspicious streams.
+
+Step 1: Open the ADS Spy application.
+Step 2: Select Quick Scan, Full Scan or Scan Specific Folder.
+Step 3: Select the folder to be scanned.
+Step 4: Start scanning the system for Alternate Data Streams.
+Step 5: Examine the detected streams.
+Step 6: Review suspicious files before taking any removal action.
+
+
+7. SNOW
+https://darkside.com.au/snow/snwdos32.zip?utm_source=chatgpt.com we need to use this link to download the exe file 
+mkdir C:\Snow-Lab
+cd /d C:\Snow-Lab
+echo Hello, this is my original text file. > Hello.txt
+type Hello.txt
+snow -C -m "This is my secret message" -p "password123" Hello.txt HelloWorld.txt
+type HelloWorld.txt
+snow -C -p "password123" HelloWorld.txt
+
+Snow is a steganography tool used to hide text information inside text files. It can protect hidden messages using a password and allows authorised users to recover the hidden information.
+
+Step 1: Create a sample text file.
+Step 2: Open Command Prompt.
+Step 3: Navigate to the directory containing the Snow tool.
+Step 4: Use a harmless sample message and a test password to demonstrate text hiding.
+Step 5: Save the resulting output file.
+Step 6: Recover the hidden message using the correct password.
+Step 7: Observe the recovered information.
+
+
+8. QUICKSTEGO
+
+QuickStego is an image steganography tool used to hide text information inside images. The original image is called the Cover Image, while the image containing hidden information is called the Stego Object.
+
+Step 1: Open the QuickStego application.
+Step 2: Upload an image to be used as the Cover Image.
+Step 3: Enter the text or upload a text file.
+Step 4: Click the Hide Text button.
+Step 5: Save the resulting image.
+Step 6: Click Get Text to recover the hidden information.
+Step 7: Compare the original image with the image containing hidden text.

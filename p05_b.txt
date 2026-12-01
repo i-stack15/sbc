@@ -1,0 +1,33 @@
+(B)
+
+To use SMAC for MAC Spoofing.
+
+1. SMAC
+
+SMAC is a Windows-based MAC address changer that allows users to modify the MAC address of a network adapter. It provides a graphical interface and features such as random MAC address generation and manual MAC address entry. It is useful for understanding MAC address configuration and network security.
+
+Step 1: Open the SMAC application from the Start Menu.
+
+Step 2: Observe the list of available network adapters.
+
+Step 3: Uncheck the Show Only Active Hardware option to view all available hardware.
+
+Step 4: Select your own network adapter from the list.
+
+Step 5: Click the Random button to generate a random MAC address.
+
+Step 6: Observe the new MAC address displayed in the New Spoofed MAC Address section.
+
+Step 7: Open the Options menu and check Automatically Restart Adapter, if available.
+
+Step 8: Apply the change using Update MAC Address on your own lab adapter.
+
+Step 9: Verify the adapter's current MAC address using:
+
+        ipconfig /all
+
+Step 10: Restore the original MAC address or default adapter setting after the experiment.
+
+RESULT:
+
+MAC address changing was studied using SMAC, and the network adapter's MAC address configuration was examined.

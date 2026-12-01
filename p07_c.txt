@@ -1,0 +1,42 @@
+PART C: DEMONSTRATE THE USE OF THE FOLLOWING FIREWALLS
+
+1. ZONEALARM AND FIREWALL ANALYZER
+
+Description:
+ZoneAlarm is a security software that provides antivirus, anti-spyware and firewall protection. It helps monitor network activity and control application access.
+
+Steps:
+1. Open the ZoneAlarm Security desktop icon.
+2. Alternatively, go to Windows Start Menu > Check Point > ZoneAlarm > ZoneAlarm Security.
+3. Observe the main status bar.
+4. Check whether the computer is secure or at risk.
+5. Open the Antivirus & Firewall panel.
+6. Examine the firewall and application control settings.
+7. Open the Web & Privacy panel.
+8. Examine the available privacy settings.
+9. Open the Mobility & Data panel.
+10. Study the Identity Protection settings.
+11. Use Firewall Analyzer to study and analyse available firewall logs.
+
+Result:
+Successfully studied ZoneAlarm firewall settings and analysed firewall activity.
+
+
+2. COMODO FIREWALL
+
+Description:
+Comodo Internet Security provides antivirus, firewall and threat-containment features. Its firewall monitors inbound and outbound network traffic and helps protect computers against network threats.
+
+Steps:
+1. Open Comodo Internet Security.
+2. Click Tasks.
+3. Select Firewall Tasks.
+4. Examine the firewall protection options.
+5. Study how the firewall monitors inbound and outbound network traffic.
+6. Examine application internet access permissions.
+7. View the active network connections.
+8. Study the options for hiding computer ports.
+9. Open Settings > Firewall to examine advanced firewall settings.
+
+Result:
+Successfully studied Comodo Firewall and its network protection features.

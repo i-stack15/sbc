@@ -1,0 +1,67 @@
+PART B: PERFORM DOS/DDOS SECURITY ANALYSIS USING THE FOLLOWING TOOLS
+
+1. HOIC (HIGH ORBIT ION CANNON)
+
+Description:
+HOIC is an open-source network stress tool originally developed to replace LOIC. It is associated with denial-of-service attacks that send large amounts of HTTP traffic to a server. It can affect service availability by overwhelming server resources.
+
+Steps:
+1. Study the purpose and features of HOIC.
+2. Examine its interface and available configuration options without targeting a public system.
+3. Understand how excessive HTTP requests can affect server performance.
+4. Study the difference between DoS and DDoS attacks.
+5. Review methods used to detect and prevent HTTP flooding.
+
+Result:
+Successfully studied HOIC and understood its role in denial-of-service attacks.
+
+
+2. LOIC (LOW ORBIT ION CANNON)
+
+Description:
+LOIC is a network stress-testing tool originally developed by Praetox Technologies. It can generate TCP, UDP and HTTP traffic. It is commonly associated with denial-of-service attacks.
+
+Steps:
+1. Study the purpose and working of LOIC.
+2. Examine its interface and available attack methods: TCP, UDP and HTTP.
+3. Understand the purpose of options such as port, timeout and threads.
+4. Study how excessive network traffic affects server availability.
+5. Review methods for detecting and preventing DoS attacks.
+
+Result:
+Successfully studied LOIC and understood its network traffic methods.
+
+
+3. HULK (HTTP UNBEARABLE LOAD KING)
+
+Description:
+HULK is an HTTP-based denial-of-service tool. It generates varied HTTP GET requests and is used in security research to understand how web servers respond to excessive request traffic.
+
+Steps:
+1. Study the purpose and working of HULK.
+2. Understand the TCP handshake process.
+3. Study how HTTP GET requests are generated.
+4. Observe how repeated requests can affect server resources in a controlled demonstration.
+5. Review methods used to protect web servers against HTTP flooding.
+
+Result:
+Successfully studied HULK and understood HTTP-based denial-of-service risks.
+
+
+4. METASPLOIT
+
+Description:
+Metasploit is a penetration-testing framework used to identify and test security weaknesses. It includes auxiliary modules for security testing, including modules related to denial-of-service conditions.
+
+Steps:
+1. Open Kali Linux.
+2. Open the terminal.
+3. Study the Metasploit Framework and its available auxiliary modules.
+4. Examine the TCP SYN flood module and understand its purpose.
+5. Study the RHOST and RPORT configuration options.
+6. Understand how SYN flooding can affect network services.
+7. Use Wireshark in an isolated lab to observe normal TCP connection traffic.
+8. Study protective measures such as firewall rules, rate limiting and SYN cookies.
+
+Result:
+Successfully studied Metasploit and understood TCP SYN flood attacks and their countermeasures.

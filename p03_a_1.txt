@@ -1,0 +1,48 @@
+PART A: PERFORM ENUMERATION
+
+[File 1 of 2 - Topics 1 to 4 of 8]
+
+1. NMAP
+   zenmap app 
+   Nmap is a powerful network scanning tool used to discover hosts, services, and open ports on a network. Its operating system detection feature sends TCP and UDP probes to a target and analyses the responses to estimate the target's operating system. To perform OS detection, use: nmap -O <TARGET_IP>
+
+   Step 1: Open Kali Linux terminal.
+   Step 2: Identify the target machine's IP address.
+   Step 3: Run the OS detection command:
+           nmap -O <TARGET_IP>
+   Step 4: Observe the detected operating system, open ports, and scan results.
+
+
+2. NETBIOS ENUMERATION
+    apt install net-tools -y
+    netstat -a
+   NetBIOS (Network Basic Input/Output System) allows computers on a local area network to communicate and share resources such as files and printers. NetBIOS names help identify Windows devices on a network. The nmblookup utility can be used to query NetBIOS name information.
+
+   Step 1: Open a terminal on the lab system.
+   Step 2: Run the NetBIOS name-service query:
+           nmblookup -A <TARGET_IP>
+   Step 3: Note the NetBIOS computer name and workgroup information, if available.
+
+
+3. SUPERSCAN
+    
+   SuperScan is a Windows-based network scanning tool used for host discovery, TCP port scanning, and checking network services. It can quickly identify responsive computers and open ports within an authorised IP range.
+
+   Step 1: Open SuperScan on Windows.
+   Step 2: Enter the authorised target IP address or IP range.
+   Step 3: Select the required host discovery and TCP port scanning options.
+   Step 4: Start the scan and note the responsive hosts and open ports.
+
+
+4. HYENA
+
+   Hyena is a Windows-based network administration and enumeration tool. It provides a graphical interface for viewing information about Windows computers and domains, including available users, groups, and shared resources, depending on the user's permissions.
+
+   Step 1: Open Hyena on a Windows system in the authorised lab.
+   Step 2: Connect to or select the target Windows computer/domain.
+   Step 3: Expand the available computer and network information.
+   Step 4: View the available users, groups, and shared resources.
+
+
+NOTE:
+Perform enumeration only on your own systems, lab network, or devices for which you have permission. Replace <TARGET_IP> with the IP address of your authorised lab machine.

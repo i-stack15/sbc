@@ -1,0 +1,60 @@
+NO. 4 (B)
+
+To perform system hacking using the following tools.
+
+[File 1 of 3 - Topics 1 to 4 of 10]
+
+1. WINRTGEN
+
+WinRTGen is a tool used to generate rainbow tables. Rainbow tables are precomputed tables used in password hash analysis. The tool allows users to select hash types such as MD5, MD4 and SHA1 and estimate the time required to generate tables.
+
+Step 1: Open WinRTGen.
+Step 2: Click on Add Table.
+Step 3: Open the Rainbow Table Properties window.
+Step 4: Select the required hash type.
+Step 5: Click on Benchmarks to view the estimated processing time and speed.
+Step 6: Click OK to add the table to the queue.
+Step 7: Start the generation process using the selected table.
+
+
+2. PWDUMP
+mkdir C:\Cybersecurity-Lab
+mkdir C:\Cybersecurity-Lab\PWDump
+mkdir C:\Cybersecurity-Lab\Evidence
+code C:\Cybersecurity-Lab\PWDump
+systeminfo | findstr /B /C:"OS Name" /C:"OS Version" /C:"System Type"
+Get-Item HKLM:\SAM
+Get-Item HKLM:\SYSTEM
+@'
+student:1001:DEMO_LM_HASH:DEMO_NT_HASH:::
+admin:1002:DEMO_LM_HASH:DEMO_NT_HASH:::
+'@ | Set-Content C:\Cybersecurity-Lab\Evidence\pwdump-demo.txt
+Get-Content C:\Cybersecurity-Lab\Evidence\pwdump-demo.txt
+PWDump is a Windows utility associated with extracting password hashes from the Security Account Manager (SAM) database. Windows stores user password information in hashed form. This tool is used in security studies to understand Windows password storage and the importance of protecting system credentials.
+
+Step 1: Study the Windows SAM database and its purpose.
+Step 2: Understand how Windows stores password hashes.
+Step 3: Examine the security permissions protecting the SAM database.
+Step 4: Study how password hash exposure can create security risks.
+
+
+3. OPHCRACK
+
+Ophcrack is a Windows password recovery and auditing tool that uses rainbow tables to analyse password hashes. It is used to demonstrate password security weaknesses in authorised laboratory environments.
+
+Step 1: Download Ophcrack from its official website.
+Step 2: Prepare the software in an authorised laboratory environment.
+Step 3: Open the Ophcrack application.
+Step 4: Load an authorised test password-hash dataset.
+Step 5: Start the analysis process.
+Step 6: Observe the results and understand password security weaknesses.
+
+
+4. FLEXISPY
+
+FlexiSPY is a mobile monitoring application that provides features for monitoring device activity. Its features include call monitoring, message monitoring, location tracking and keystroke monitoring. Such applications raise important privacy and security concerns.
+
+Step 1: Study the features of FlexiSPY.
+Step 2: Understand its mobile monitoring capabilities.
+Step 3: Examine the privacy and security risks associated with monitoring applications.
+Step 4: Study methods of detecting and preventing unauthorised monitoring software.

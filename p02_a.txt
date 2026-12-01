@@ -1,0 +1,17 @@
+PART A: USE PROXY WORKBENCH TO SEE THE DATA PASSING THROUGH IT AND SAVE THE DATA TO FILE
+
+Description:
+Proxy Workbench is a proxy server that displays data passing between clients and servers in real time. It supports the analysis of email, web and FTP traffic. It also provides an animated connection diagram showing socket connections and allows the captured data to be saved.
+
+Steps:
+1. Open Proxy Workbench.
+2. Configure the required proxy connection for your own test application.
+3. Start Proxy Workbench to view the data passing through it.
+4. Generate test traffic using an email client, web browser or FTP client.
+5. Observe the data displayed in real time.
+6. Select a connection to examine its details.
+7. Use the save or export option to save the captured data to a file.
+8. Stop the capture after completing the analysis.
+
+Result:
+Successfully observed and saved network data using Proxy Workbench.

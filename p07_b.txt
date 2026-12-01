@@ -1,0 +1,15 @@
+PART B: USE DROID SHEEP ON MOBILE FOR SESSION HIJACKING
+
+Description:
+DroidSheep is an Android application designed to demonstrate web session hijacking (sidejacking). It listens for HTTP packets over wireless networks and identifies session information. It supports different wireless network configurations.
+
+Steps:
+1. Study the purpose and working of DroidSheep.
+2. Understand how HTTP packets can contain session information.
+3. Study the role of the libpcap library and arpspoof.
+4. Understand how session hijacking can affect users on insecure networks.
+5. Examine the risks of using unencrypted HTTP connections.
+6. Study security measures such as HTTPS, secure cookies and protected Wi-Fi networks.
+
+Result:
+Successfully studied DroidSheep and understood the risks of mobile web session hijacking.

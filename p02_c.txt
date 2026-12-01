@@ -1,0 +1,32 @@
+PART C: USE THE FOLLOWING CENSORSHIP CIRCUMVENTION TOOLS
+
+1. ALKASIR
+
+Description:
+Alkasir is a censorship circumvention tool designed to help users access information and websites restricted by Internet Service Providers or regional restrictions.
+
+Steps:
+1. Learn about the purpose and working of Alkasir.
+2. Check whether the tool is available from a trustworthy source.
+3. Review its official documentation and safety information.
+4. Study how it helps users access restricted information.
+5. Understand its privacy and security limitations.
+
+Result:
+Successfully studied Alkasir and its purpose as a censorship circumvention tool.
+
+
+2. TAILS OS
+
+Description:
+Tails (The Amnesic Incognito Live System) is an open-source operating system focused on privacy and security. It is designed to help users protect their digital activity and is used by journalists, activists and other privacy-conscious users.
+
+Steps:
+1. Visit the official Tails website.
+2. Read about the features and purpose of Tails OS.
+3. Learn how to download it safely from the official source.
+4. Study its privacy and security features.
+5. Understand how its live operating system environment works.
+
+Result:
+Successfully studied Tails OS and its privacy and security features.

@@ -1,0 +1,87 @@
+PRACTICAL NO. 1
+B. SCAN THE NETWORK USING THE FOLLOWING TOOLS
+
+Aim:
+To study different network scanning tools and identify active devices, open ports and network services in an authorised lab network.
+
+[File 1 of 2 - Topics 1 to 4 of 8]
+
+1. Hping2 / Hping3
+
+ hping3 –A 192.168.0.1 
+ hping3 -8 1-600 –S 10.10.50.202 
+ hping3 –F –P -U 10.10.50.202
+
+Description:
+Hping2 and Hping3 are command-line network tools used to create and analyse TCP, UDP and ICMP packets. They are useful for network testing and troubleshooting.
+
+Steps:
+1. Open Kali Linux.
+2. Open the terminal.
+3. Check whether Hping3 is installed.
+4. Select an authorised lab system as the target.
+5. Perform a basic connectivity or packet test.
+6. Observe the responses received.
+7. Record the results.
+
+Result:
+Hping3 was used to study packet generation and network response testing.
+
+
+2. Advanced IP Scanner
+
+Description:
+Advanced IP Scanner is a network scanning tool that identifies computers and devices connected to a local network.
+
+Steps:
+1. Install and open Advanced IP Scanner.
+2. Enter the authorised local IP range.
+3. Click Scan.
+4. Wait for the scanning process to complete.
+5. Observe the active devices.
+6. Note their IP addresses, device names and available services.
+
+Result:
+Advanced IP Scanner was used to identify active devices on the local network.
+
+
+3. Angry IP Scanner
+
+Description:
+Angry IP Scanner is an open-source network scanner used to scan IP addresses and ports.
+
+Steps:
+1. Install and open Angry IP Scanner.
+2. Enter the starting and ending IP addresses.
+3. Select the required scanning options.
+4. Click Start.
+5. Wait for the scan to complete.
+6. Observe the active IP addresses and available information.
+7. Save the results if required.
+
+Result:
+Angry IP Scanner was used to identify active hosts in the selected network range.
+
+
+4. Masscan
+
+masscan -p22,80,445 192.168.1.0/24
+
+Description:
+Masscan is a high-speed TCP port scanner that uses asynchronous packet transmission to identify open ports.
+
+Steps:
+1. Open Kali Linux.
+2. Open the terminal.
+3. Check whether Masscan is installed.
+4. Select an authorised lab network range.
+5. Specify the ports to be checked.
+6. Start the scan within the permitted lab range.
+7. Observe the open-port results.
+
+Result:
+Masscan was used to study high-speed port scanning in a controlled network.
+
+
+Note:
+Perform all scans and packet tests only on authorised systems and controlled lab networks.

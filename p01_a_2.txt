@@ -1,0 +1,96 @@
+PRACTICAL NO. 1
+A. TOOLS TO PERFORM FOOTPRINTING AND RECONNAISSANCE
+
+Aim:
+To study and use different tools for collecting basic information about a domain, website, network and its systems.
+
+[File 2 of 3 - Topics 5 to 8 of 9]
+
+5. Metasploit (For Information Gathering)
+
+Description:
+Metasploit Framework is a security testing framework that provides modules for information gathering and authorised security assessment.
+
+apt install metasploit-framework -y
+service postgresql start
+ msfdb init
+  msfconsole
+  db_status
+  workspace -a Metasploit_Lab
+  workspace
+  db_nmap -sn 10.10.50.0/24
+   db_nmap -sV -p 139,445 --open 10.10.50.0/24
+    search smb_version
+     use auxiliary/scanner/smb/smb_version
+     show options
+     set RHOSTS 10.10.50.0/24
+     run
+    hosts
+    
+Steps:
+1. Open Kali Linux.
+2. Start the Metasploit Framework.
+3. Wait for the framework console to load.
+4. View the available information-gathering modules.
+5. Select a suitable discovery or scanning module.
+6. Configure the authorised lab target.
+7. Run the module.
+8. Observe the discovered host, service and port information.
+
+Result:
+Metasploit was used to study information-gathering and network discovery features in a controlled lab.
+
+
+6. Whois Lookup Tools for Mobile – DNS Tools, Whois and Ultra Tools Mobile
+
+Description:
+WHOIS tools provide domain registration information such as registrar, name servers, IP address details and registration dates. Mobile DNS tools also help examine DNS records.
+
+Steps:
+1. Open a WHOIS or DNS lookup application on the mobile device.
+2. Enter the domain name to be checked.
+3. Select WHOIS lookup or DNS lookup.
+4. Start the search.
+5. Observe the domain registration details or DNS records.
+6. Note the available information.
+
+Result:
+Mobile WHOIS and DNS tools were used to examine domain and DNS information.
+
+
+7. Smart Whois
+
+Description:
+SmartWhois is a lookup tool used to obtain registration and network information about domain names and IP addresses.
+
+Steps:
+1. Open SmartWhois.
+2. Enter the required domain name or IP address.
+3. Start the lookup.
+4. Wait for the result.
+5. Observe the available registration, network and location-related details.
+6. Record the relevant information.
+
+Result:
+SmartWhois was used to retrieve available WHOIS information.
+
+
+8. eMailTracker Pro
+
+Description:
+eMailTracker Pro is an email tracking tool that analyses email headers and displays available routing information.
+
+Steps:
+1. Open eMailTracker Pro.
+2. Select Trace Headers or Trace Email Address.
+3. Enter the email message header.
+4. Click Okay to start the trace.
+5. Open the Trace Reports section.
+6. Observe the status and available routing details.
+
+Result:
+eMailTracker Pro was used to examine email header information and trace reports.
+
+
+Note:
+Perform reconnaissance and scanning only on your own systems or systems for which you have permission.

@@ -1,0 +1,57 @@
+PART E: USE THE FOLLOWING TOOLS TO PROTECT ATTACKS ON WEB SERVERS
+
+1. ID SERVER
+
+Description:
+ID Server is a server information-gathering tool. It extracts information such as domain name, open ports and server type from a specified server.
+
+Steps:
+1. Download and install the ID Server tool from a trusted source.
+2. Open the ID Server application.
+3. Enter the URL or IP address of your own test server.
+4. Click the Query The Server button.
+5. View the extracted server information.
+6. Examine details such as domain name, open ports and server type.
+
+Result:
+Successfully collected server information using ID Server.
+
+
+2. MICROSOFT BASELINE SECURITY ANALYZER (MBSA)
+
+Description:
+Microsoft Baseline Security Analyzer (MBSA) is a Windows-based security and patch-management tool. It identifies missing security updates and common security misconfigurations.
+
+Steps:
+1. Open Microsoft Baseline Security Analyzer.
+2. Select the required scanning options.
+3. Choose the local system, remote system or computer range to scan.
+4. Start the security scan.
+5. Allow the tool to check for available security updates.
+6. View the Security Update Scan Results.
+7. Examine the missing security updates.
+8. Check the Administrative Vulnerabilities section.
+9. Examine System Information, IIS Scan Results, SQL Server Results and Desktop Application Results.
+
+Result:
+Successfully scanned the system using MBSA and identified missing updates and security misconfigurations.
+
+
+3. SYHUNT HYBRID
+
+Description:
+Syhunt Hybrid is a security testing tool that supports Dynamic Scanning, Code Scanning and Log Scanning. It identifies web application vulnerabilities and provides recommendations to resolve them.
+
+Steps:
+1. Open Syhunt Hybrid.
+2. Select Dynamic Scanning.
+3. Enter the URL or IP address of your own test web application.
+4. Start the scanning process.
+5. Wait for the scan to complete.
+6. View the scanning results.
+7. Select a detected vulnerability to examine its details.
+8. Read the vulnerability description.
+9. Review the recommended solution provided by the tool.
+
+Result:
+Successfully scanned a test web application using Syhunt Hybrid and viewed vulnerability details and recommended solutions.

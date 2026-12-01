@@ -1,0 +1,24 @@
+PRACTICAL NO. 4 (A)
+
+To perform mobile network scanning using NESSUS.
+
+1. NESSUS
+
+Nessus is a vulnerability scanning tool that provides features for identifying security issues in mobile devices. It uses Mobile Device Management (MDM) information and Active Directory servers to obtain details about registered mobile devices. It helps security administrators identify potential mobile security vulnerabilities.
+
+Step 1: Open Nessus Manager.
+
+Step 2: Ensure that the Nessus scanner can communicate with the Mobile Device Management (MDM) server.
+
+Step 3: Configure the required authentication information for the management server.
+
+Step 4: Enable the Nessus Mobile Devices plugin family.
+
+Step 5: Provide the required administrative credentials for Active Directory, if applicable.
+
+Step 6: Run the mobile device information query.
+
+Step 7: Review the retrieved mobile device information and identify possible security vulnerabilities.
+
+RESULT:
+Mobile network scanning was studied using Nessus and Mobile Device Management information.

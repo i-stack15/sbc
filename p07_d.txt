@@ -1,0 +1,28 @@
+PART D: USE HONEYBOT TO CAPTURE MALICIOUS NETWORK TRAFFIC
+
+Description:
+HoneyBOT is a set of scripts and libraries used to capture and analyse network packet captures with PacketTotal.com. It provides scripts for capturing traffic, uploading packet captures and analysing network connections.
+
+Main Scripts:
+1. capture-and-analyze.py – Captures network traffic for a specified period.
+2. upload-and-analyze.py – Uploads and analyses packet capture files.
+3. trigger-and-analyze.py – Starts capturing when an unknown connection is detected.
+
+Steps:
+1. Open the terminal.
+2. Navigate to the HoneyBOT folder.
+3. List the available network interfaces using:
+
+   python capture-and-analyze.py --list-interfaces
+
+4. Select the required network interface.
+5. Capture traffic for a specified period using:
+
+   python capture-and-analyze.py --seconds 60 --interface <INTERFACE>
+
+6. View the captured packet information.
+7. Study the available analysis options.
+8. Examine the packet capture results.
+
+Result:
+Successfully studied HoneyBOT and captured network traffic for analysis.

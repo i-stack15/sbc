@@ -1,0 +1,123 @@
+PRACTICAL NO. 1
+A. TOOLS TO PERFORM FOOTPRINTING AND RECONNAISSANCE
+
+Aim:
+To study and use different tools for collecting basic information about a domain, website, network and its systems.
+
+[File 1 of 3 - Topics 1 to 4 of 9]
+
+1. Recon-ng (Using Kali Linux)
+
+Description:
+Recon-ng is a web reconnaissance framework used for information gathering. It provides different modules to collect domain and network-related information.
+
+Steps:
+1. apt update
+2. apt install recon-ng.
+3. show modules
+4. marketplace search netcraft
+5. marketplace install <netcraft link>
+6. marketplace refresh
+7. modules load recon/domains-hosts/netcraft
+8. options set SOURCE google.com
+9. open list
+10. run
+
+Result:
+Recon-ng was used to study reconnaissance modules and collect information about the specified domain.
+
+
+2. FOCA Tool
+
+Description:
+FOCA stands for Fingerprinting Organizations with Collected Archives. It finds metadata and hidden information in documents available on websites.
+
+Steps:
+1. Open the FOCA application.
+2. Create a new project.
+3. Enter the project name and target domain.
+4. Select the required search engines.
+5. Start the search.
+6. Review the files found by FOCA.
+7. Select a file and analyse its metadata.
+8. Observe details such as author, username and file dates.
+
+Result:
+FOCA was used to identify documents and examine their available metadata.
+
+
+3. Windows Command Line Utilities
+
+Description:
+Windows command-line utilities help collect network information and troubleshoot connectivity and DNS-related problems.
+
+A. Ping
+
+Steps:
+1. Open Command Prompt.
+2. Type: ping example.com
+3. Press Enter.
+4. Observe the replies, response time and packet statistics.
+
+cmd: Ping example.com –f –l 1500
+
+B. Tracert Using Ping
+
+Steps:
+1. Open Command Prompt.
+2. Use the ping command to check whether the destination is reachable.
+3. Note the response time and packet loss.
+4. Use the result as an initial connectivity check before tracing the route.
+
+C. Tracert tool
+
+use tool www.visualroute.com
+
+Steps:
+1. Open Command Prompt.
+2. Type: tracert example.com
+3. Press Enter.
+4. Observe the intermediate network hops.
+5. Note the response times and destination route.
+
+D. NSLookup
+
+cmd:- 
+nslookup
+server 1.1.1.1
+set type=any
+ls -d google.com
+
+Steps:
+1. Open Command Prompt.
+2. Type: nslookup example.com
+3. Press Enter.
+4. Observe the DNS server and IP address returned.
+5. To check a specific record, use the appropriate NSLookup query.
+
+Result:
+Windows command-line utilities were used to examine connectivity, routing and DNS information.
+
+
+4. Website Copier Tool – HTTrack
+
+Description:
+HTTrack is a website copier tool used to download a website for offline browsing and analysis.
+
+Steps:
+1. Download and install WinHTTrack.
+2. Open the HTTrack application.
+3. Create a new project and enter its name.
+4. Enter the website URL that you are authorised to copy.
+5. Select the destination folder.
+6. Start the download process.
+7. Wait until the website files are downloaded.
+8. Open the downloaded website from the local folder.
+9. Compare its structure with the original website.
+
+Result:
+HTTrack was used to create a local copy of an authorised website for offline study.
+
+
+Note:
+Perform reconnaissance and scanning only on your own systems or systems for which you have permission.

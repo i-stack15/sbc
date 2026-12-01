@@ -1,0 +1,83 @@
+PRACTICAL NO. 1
+B. SCAN THE NETWORK USING THE FOLLOWING TOOLS
+
+Aim:
+To study different network scanning tools and identify active devices, open ports and network services in an authorised lab network.
+
+[File 2 of 2 - Topics 5 to 8 of 8]
+
+5. NEET
+
+Description:
+NEET is a network penetration-testing tool that coordinates different network tools to gather information about network services.
+
+Steps:
+1. Open the system where NEET is installed.
+2. Start the NEET application.
+3. Select the authorised lab target.
+4. Choose the required network discovery or scanning option.
+5. Start the scan.
+6. Observe the discovered services and results.
+7. Record the findings.
+
+Result:
+NEET was studied for network information gathering and service identification.
+
+
+6. CurrPorts
+
+Description:
+CurrPorts is a Windows utility that displays currently opened TCP/IP and UDP ports and the processes associated with them.
+
+Steps:
+1. Open the Windows system.
+2. Run the CurrPorts application.
+3. Observe the list of active TCP/IP connections.
+4. Check the local and remote addresses.
+5. Observe the port numbers and associated process names.
+6. Identify any unexpected connections for further investigation.
+7. Record the results.
+
+Result:
+CurrPorts was used to examine active network connections and their associated processes.
+
+
+7. Colasoft Packet Builder
+
+Description:
+Colasoft Packet Builder is a tool used to create, customise, import and export network packets for testing.
+
+Steps:
+1. Open Colasoft Packet Builder.
+2. Click Add to create a new packet.
+3. Select the packet type, such as ARP, IP, TCP or UDP.
+4. Configure the packet fields for the authorised lab test.
+5. Select the appropriate network adapter.
+6. Review the packet settings.
+7. Send the packet only within the controlled lab environment.
+8. Observe the result.
+
+Result:
+Colasoft Packet Builder was used to study packet creation and customisation.
+
+
+8. The Dude
+
+Description:
+The Dude is a network monitoring application developed by MikroTik. It automatically discovers network devices and helps monitor the network environment.
+
+Steps:
+1. Install and open The Dude.
+2. Open the network discovery option.
+3. Enter the authorised network range.
+4. Start the discovery process.
+5. Wait for the application to detect devices.
+6. Observe the discovered devices and network connections.
+7. Review the network map and monitoring information.
+
+Result:
+The Dude was used to discover and monitor devices in the selected network.
+
+
+Note:
+Perform all scans and packet tests only on authorised systems and controlled lab networks.

@@ -1,0 +1,33 @@
+
+
+
+PART 6(A): Use Social Engineering Toolkit (SET) on Kali Linux
+
+
+ part 6.1
+  File  : p06_a.txt
+  Topic : Topic 1 of Part 6(A)
+          1. Social Engineering Toolkit (SET)
+
+
+PART 6(B): Perform DoS/DDoS Security Analysis Using the Following Tools
+
+
+ part 6.2
+  File  : p06_b.txt
+  Topic : Topics 1-4 of Part 6(B)
+          1. HOIC
+          2. LOIC
+          3. HULK
+          4. Metasploit
+
+
+PART 6(C): Use Burp Suite to Inspect and Modify Traffic
+
+
+ part 6.3
+  File  : p06_c.txt
+  Topic : Topic 1 of Part 6(C)
+          1. Burp Suite
+
+

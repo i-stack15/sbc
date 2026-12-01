@@ -1,0 +1,28 @@
+PRACTICAL NO. 1
+A. TOOLS TO PERFORM FOOTPRINTING AND RECONNAISSANCE
+
+Aim:
+To study and use different tools for collecting basic information about a domain, website, network and its systems.
+
+[File 3 of 3 - Topics 9 to 9 of 9]
+
+9. Mobile Network Tools – Network Scanner, Fing, Network Discovery Tool and PortDroid
+
+Description:
+These mobile applications are used to discover devices connected to a network and view available network details.
+
+Steps:
+1. Connect the mobile device to an authorised Wi-Fi network.
+2. Open a network scanning application.
+3. Start scanning the local network.
+4. Observe the connected devices.
+5. Open a device entry to view its available IP address and other details.
+6. Use the port scanning feature only on authorised lab devices.
+7. Record the scan results.
+
+Result:
+Mobile network tools were used to identify devices and examine basic network information.
+
+
+Note:
+Perform reconnaissance and scanning only on your own systems or systems for which you have permission.

@@ -1,0 +1,23 @@
+ (C)
+
+To use Capsa Network Analyser.
+
+1. CAPSA NETWORK ANALYSER
+
+Capsa Network Analyser is a network monitoring and packet analysis tool used to capture and analyse network traffic. It helps users monitor network activity, identify communication issues and examine network performance. It provides different network and analysis profiles for capturing useful network information.
+
+Step 1: Open the Capsa application by double-clicking its desktop icon.
+
+Step 2: On the Start Page, select the required Network Interface Cards (NICs) from the Capture panel.
+
+Step 3: Select a suitable Network Profile from the Network Profile panel.
+
+Step 4: Select Full Analysis from the Analysis Profile panel.
+
+Step 5: Click the Run button to start capturing network traffic.
+
+Step 6: Observe the captured network traffic and analyse the available network information.
+
+RESULT:
+
+Network traffic was captured and analysed using Capsa Network Analyser.

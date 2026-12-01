@@ -1,0 +1,51 @@
+
+
+
+PART 7(A): Perform Web Application Scanning Using OWASP ZAP
+
+
+ part 7.1
+  File  : p07_a.txt
+  Topic : Topic 1 of Part 7(A)
+          1. OWASP ZAP
+
+
+PART 7(B): Use DroidSheep on Mobile for Session Hijacking
+
+
+ part 7.2
+  File  : p07_b.txt
+  Topic : Topic 1 of Part 7(B)
+          1. DroidSheep
+
+
+PART 7(C): Demonstrate the Use of the Following Firewalls
+
+
+ part 7.3
+  File  : p07_c.txt
+  Topic : Topics 1-2 of Part 7(C)
+          1. ZoneAlarm and Firewall Analyzer
+          2. Comodo Firewall
+
+
+PART 7(D): Use HoneyBOT to Capture Malicious Network Traffic
+
+
+ part 7.4
+  File  : p07_d.txt
+  Topic : Topic 1 of Part 7(D)
+          1. HoneyBOT
+
+
+PART 7(E): Use the Following Tools to Protect Web Servers
+
+
+ part 7.5
+  File  : p07_e.txt
+  Topic : Topics 1-3 of Part 7(E)
+          1. ID Server
+          2. Microsoft Baseline Security Analyzer (MBSA)
+          3. Syhunt Hybrid
+
+

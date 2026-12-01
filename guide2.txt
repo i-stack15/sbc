@@ -1,0 +1,43 @@
+PART 2(A): Use Proxy Workbench to See the Data Passing Through It and Save the Data to File
+
+
+ part 2.1
+  File  : p02_a.txt
+  Topic : Topic 1 of Part 2(A)
+          1. Proxy Workbench
+
+
+PART 2(B): Perform Network Discovery Using the Following Tools
+
+
+ part 2.2
+  File  : p02_b.txt
+  Topic : Topics 1-4 of Part 2(B)
+          1. SolarWinds Network Topology Mapper
+          2. OpManager
+          3. NetworkView
+          4. LANState Pro
+
+
+PART 2(C): Use the Following Censorship Circumvention Tools
+
+
+ part 2.3
+  File  : p02_c.txt
+  Topic : Topics 1-2 of Part 2(C)
+          1. Alkasir
+          2. Tails OS
+
+
+PART 2(D): Use Scanning Tools for Mobile
+
+
+ part 2.4
+  File  : p02_d.txt
+  Topic : Topics 1-4 of Part 2(D)
+          1. Network Scanner
+          2. Fing - Network Tool
+          3. Network Discovery Tool
+          4. PortDroid Tool
+
+

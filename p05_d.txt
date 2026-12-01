@@ -1,0 +1,23 @@
+(D)
+
+To use Omnipeek Network Analyzer.
+
+1. OMNIPEEK NETWORK ANALYSER
+
+Omnipeek is a high-performance network protocol analyser used for network monitoring, packet analysis and troubleshooting. It supports thousands of protocols and provides real-time network traffic analysis. It also offers graphical displays, Wi-Fi troubleshooting, remote network monitoring and voice and video traffic analysis.
+
+Step 1: Open the Omnipeek application.
+
+Step 2: Select the required network interface or network segment for monitoring.
+
+Step 3: Start capturing network traffic.
+
+Step 4: Observe the captured packets and protocol information.
+
+Step 5: Use the graphical displays to examine network traffic and performance.
+
+Step 6: Analyse the captured data to identify network issues and communication problems.
+
+RESULT:
+
+Network monitoring and protocol analysis features of Omnipeek Network Analyser were studied.

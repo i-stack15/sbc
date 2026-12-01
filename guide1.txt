@@ -1,0 +1,48 @@
+
+
+
+PART 1(A): Tools to Perform Footprinting and Reconnaissance
+
+
+Practical part 1.1
+  File  : p01_a_1.txt
+  Topic : Topics 1-4 of Part 1(A)
+          1. Recon-ng (Using Kali Linux)
+          2. FOCA Tool
+          3. Windows Command Line Utilities (Ping, Tracert using Ping, Tracert, NSLookup)
+          4. Website Copier Tool - HTTrack
+
+Practical part 1.2
+  File  : p01_a_2.txt
+  Topic : Topics 5-8 of Part 1(A)
+          5. Metasploit (for information gathering)
+          6. Whois Lookup Tools for Mobile (DNS Tools, Whois, Ultra Tools Mobile)
+          7. Smart Whois
+          8. eMailTracker Pro
+
+Practical part 1.3
+  File  : p01_a_3.txt
+  Topic : Topic 9 of Part 1(A)
+          9. Mobile Network Tools (Network Scanner, Fing, Network Discovery Tool, PortDroid)
+
+
+PART 1(B): Scan the Network Using the Following Tools
+
+
+Practical part 1.4
+  File  : p01_b_1.txt
+  Topic : Topics 1-4 of Part 1(B)
+          1. Hping2 / Hping3
+          2. Advanced IP Scanner
+          3. Angry IP Scanner
+          4. Masscan
+
+Practical part 1.5
+  File  : p01_b_2.txt
+  Topic : Topics 5-8 of Part 1(B)
+          5. NEET
+          6. CurrPorts
+          7. Colasoft Packet Builder
+          8. The Dude
+
+

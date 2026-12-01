@@ -1,0 +1,33 @@
+
+
+
+PART 3(A): Perform Enumeration
+
+
+ part 3.1
+  File  : p03_a_1.txt
+  Topic : Topics 1-4 of Part 3(A)
+          1. Nmap
+          2. NetBIOS Enumeration
+          3. SuperScan
+          4. Hyena
+
+ part 3.2
+  File  : p03_a_2.txt
+  Topic : Topics 5-8 of Part 3(A)
+          5. SoftPerfect Network Scanner
+          6. OpUtils
+          7. SolarWinds Engineer's Toolset
+          8. Wireshark
+
+
+PART 3(B): Perform Vulnerability Analysis
+
+
+ part 3.3
+  File  : p03_b.txt
+  Topic : Topics 1-2 of Part 3(B)
+          1. Nessus
+          2. OpenVAS
+
+

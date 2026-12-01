@@ -1,0 +1,38 @@
+
+
+
+PART 4(A): Perform Mobile Network Scanning Using Nessus
+
+
+ part 4.1
+  File  : p04_a.txt
+  Topic : Topic 1 of Part 4(A)
+          1. Nessus
+
+
+PART 4(B): Perform System Hacking Using the Following Tools
+
+
+ part 4.2
+  File  : p04_b_1.txt
+  Topic : Topics 1-4 of Part 4(B)
+          1. WinRTGen
+          2. PWDump
+          3. Ophcrack
+          4. FlexiSPY
+
+ part 4.3
+  File  : p04_b_2.txt
+  Topic : Topics 5-8 of Part 4(B)
+          5. NTFS Stream Manipulation
+          6. ADS Spy
+          7. Snow
+          8. QuickStego
+
+ part 4.4
+  File  : p04_b_3.txt
+  Topic : Topics 9-10 of Part 4(B)
+          9. Clearing Audit Policies
+          10. Clearing Logs
+
+

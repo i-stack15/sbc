@@ -1,0 +1,49 @@
+PART A: PERFORM ENUMERATION
+
+[File 2 of 2 - Topics 5 to 8 of 8]
+
+5. SOFTPERFECT NETWORK SCANNER
+
+   SoftPerfect Network Scanner is a network discovery and management tool. It can ping computers, scan ports, discover shared folders, and retrieve available device information through services and protocols such as WMI, SNMP, HTTP, SSH, and PowerShell.
+
+   Step 1: Open SoftPerfect Network Scanner on Windows.
+   Step 2: Select or enter the authorised local network IP range.
+   Step 3: Choose the required discovery options, such as ping, port scanning, and shared-folder discovery.
+   Step 4: Click Start Scanning.
+   Step 5: Note the discovered devices, IP addresses, MAC addresses, open ports, and shared folders.
+
+
+6. OPUTILS
+
+   OpUtils is an IP address and switch-port management tool used by network administrators to monitor, diagnose, and troubleshoot network resources. It helps identify IP address usage, locate devices, and view switch-port information.
+
+   Step 1: Open the OpUtils web console.
+   Step 2: Configure the authorised network range or devices.
+   Step 3: Run the required IP address or switch-port scan.
+   Step 4: Review the discovered IP addresses, device details, and switch-port information.
+
+
+7. SOLARWINDS ENGINEER'S TOOLSET
+
+   SolarWinds Engineer's Toolset is a collection of network administration and troubleshooting utilities. It provides tools for network discovery, diagnostics, performance monitoring, and bandwidth measurement to help engineers analyse network connectivity and performance.
+
+   Step 1: Open SolarWinds Engineer's Toolset.
+   Step 2: Select the required network discovery or diagnostic tool.
+   Step 3: Enter the authorised target IP address or network range.
+   Step 4: Run the scan or diagnostic test.
+   Step 5: Review the device, connectivity, and network performance results.
+
+
+8. WIRESHARK
+
+   Wireshark is a free, open-source network protocol analyser used to capture and inspect network packets. It helps with network troubleshooting, protocol analysis, and understanding communication between devices. It was originally known as Ethereal and was renamed Wireshark in 2006.
+
+   Step 1: Open Wireshark.
+   Step 2: Select the network interface used by the lab machine.
+   Step 3: Start packet capture.
+   Step 4: Generate authorised test network traffic.
+   Step 5: Stop the capture and examine packets using protocol details and display filters.
+
+
+NOTE:
+Perform enumeration only on your own systems, lab network, or devices for which you have permission. Replace <TARGET_IP> with the IP address of your authorised lab machine.

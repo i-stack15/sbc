@@ -1,0 +1,27 @@
+PART B: PERFORM VULNERABILITY ANALYSIS
+
+1. NESSUS
+
+   Nessus is a vulnerability assessment tool developed by Tenable. It scans computers and networks to identify security weaknesses, outdated software, misconfigurations, and vulnerabilities. It helps security professionals assess risks and find possible solutions to protect systems.
+  
+   Step 1: Install and open Nessus, then access its web interface.
+   Step 2: Complete the initial setup and allow the vulnerability plugins to update.
+   Step 3: Create a new Basic Network Scan.
+   Step 4: Enter the authorised target IP address.
+   Step 5: Launch the scan and review the discovered vulnerabilities, severity levels, and recommended fixes.
+
+2. OPENVAS
+
+   OpenVAS (Open Vulnerability Assessment Scanner) is an open-source vulnerability scanning tool. It performs security checks on networks and computers to identify vulnerabilities, outdated services, and security misconfigurations. It provides detailed reports containing vulnerability information, severity levels, and recommended solutions.
+
+   Step 1: Open the Greenbone Security Assistant (GSA) web interface.
+   Step 2: Ensure the vulnerability feed is available and updated.
+   Step 3: Create or select a scan task and enter the authorised target IP address.
+   Step 4: Start the scan.
+   Step 5: Review the scan report, vulnerability details, severity levels, and recommended solutions.
+
+RESULT:
+Enumeration was performed using the listed tools, and vulnerability analysis was carried out using Nessus and OpenVAS on authorised lab systems.
+RESULT:
+
+Vulnerability analysis was performed using Nessus and OpenVAS to identify security weaknesses and assess the security of authorised lab systems.

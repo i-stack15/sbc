@@ -1,0 +1,39 @@
+
+
+
+PART 5(A): Use Wireshark to Sniff the Network
+
+
+ part 5.1
+  File  : p05_a.txt
+  Topic : Topic 1 of Part 5(A)
+          1. Wireshark
+
+
+PART 5(B): Use SMAC for MAC Spoofing
+
+
+ part 5.2
+  File  : p05_b.txt
+  Topic : Topic 1 of Part 5(B)
+          1. SMAC
+
+
+PART 5(C): Use Capsa Network Analyser
+
+
+ part 5.3
+  File  : p05_c.txt
+  Topic : Topic 1 of Part 5(C)
+          1. Capsa Network Analyser
+
+
+PART 5(D): Use Omnipeek Network Analyzer
+
+
+ part 5.4
+  File  : p05_d.txt
+  Topic : Topic 1 of Part 5(D)
+          1. Omnipeek Network Analyser
+
+
