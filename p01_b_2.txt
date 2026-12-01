@@ -8,6 +8,15 @@ To study different network scanning tools and identify active devices, open port
 
 5. NEET
 
+apt update
+apt install git -y
+cd /opt
+git clone https://github.com/JonnyHightower/neet.git
+cd /opt/neet
+chmod +x install.sh
+./install.sh
+neet --help
+
 Description:
 NEET is a network penetration-testing tool that coordinates different network tools to gather information about network services.
 
