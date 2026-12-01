@@ -1,18 +1,6 @@
-MAIN GUIDE - SECURITY BREACHES AND COUNTERMEASURES (PRACTICALS)
-================================================================
 
-How to use this folder:
-  - guide.txt        : this main index (all practicals, parts, files and topics)
-  - guide1..7.txt    : one guide per practical, listing its detail files
-  - pNN_X.txt        : detail file for Practical NN, Part X
-  - pNN_X_k.txt      : used when a part has more than 4 topics; the part is split
-                       into files of at most 4 topics each (k = file number)
 
-================================================================
-INDEX
-================================================================
-
-PRACTICAL 1 - Footprinting, Reconnaissance and Network Scanning
+ 1 - Footprinting, Reconnaissance and Network Scanning
   (details: guide1.txt)
   Part 1(A): Tools to Perform Footprinting and Reconnaissance
       p01_a_1.txt    -> Topics 1-4: Recon-ng (Using Kali Linux); FOCA Tool; Windows Command Line Utilities (Ping, Tracert using Ping, Tracert, NSLookup); Website Copier Tool - HTTrack
@@ -22,7 +10,7 @@ PRACTICAL 1 - Footprinting, Reconnaissance and Network Scanning
       p01_b_1.txt    -> Topics 1-4: Hping2 / Hping3; Advanced IP Scanner; Angry IP Scanner; Masscan
       p01_b_2.txt    -> Topics 5-8: NEET; CurrPorts; Colasoft Packet Builder; The Dude
 
-PRACTICAL 2 - Proxy, Network Discovery and Censorship Circumvention
+ 2 - Proxy, Network Discovery and Censorship Circumvention
   (details: guide2.txt)
   Part 2(A): Use Proxy Workbench to See the Data Passing Through It and Save the Data to File
       p02_a.txt      -> Topic 1: Proxy Workbench
@@ -33,7 +21,7 @@ PRACTICAL 2 - Proxy, Network Discovery and Censorship Circumvention
   Part 2(D): Use Scanning Tools for Mobile
       p02_d.txt      -> Topics 1-4: Network Scanner; Fing - Network Tool; Network Discovery Tool; PortDroid Tool
 
-PRACTICAL 3 - Enumeration and Vulnerability Analysis
+ 3 - Enumeration and Vulnerability Analysis
   (details: guide3.txt)
   Part 3(A): Perform Enumeration
       p03_a_1.txt    -> Topics 1-4: Nmap; NetBIOS Enumeration; SuperScan; Hyena
@@ -41,7 +29,7 @@ PRACTICAL 3 - Enumeration and Vulnerability Analysis
   Part 3(B): Perform Vulnerability Analysis
       p03_b.txt      -> Topics 1-2: Nessus; OpenVAS
 
-PRACTICAL 4 - Mobile Network Scanning and System Hacking
+ 4 - Mobile Network Scanning and System Hacking
   (details: guide4.txt)
   Part 4(A): Perform Mobile Network Scanning Using Nessus
       p04_a.txt      -> Topic 1: Nessus
@@ -50,7 +38,7 @@ PRACTICAL 4 - Mobile Network Scanning and System Hacking
       p04_b_2.txt    -> Topics 5-8: NTFS Stream Manipulation; ADS Spy; Snow; QuickStego
       p04_b_3.txt    -> Topics 9-10: Clearing Audit Policies; Clearing Logs
 
-PRACTICAL 5 - Network Sniffing, MAC Spoofing and Network Analysis
+ 5 - Network Sniffing, MAC Spoofing and Network Analysis
   (details: guide5.txt)
   Part 5(A): Use Wireshark to Sniff the Network
       p05_a.txt      -> Topic 1: Wireshark
@@ -61,7 +49,7 @@ PRACTICAL 5 - Network Sniffing, MAC Spoofing and Network Analysis
   Part 5(D): Use Omnipeek Network Analyzer
       p05_d.txt      -> Topic 1: Omnipeek Network Analyser
 
-PRACTICAL 6 - Social Engineering, DoS/DDoS Analysis and Burp Suite
+ 6 - Social Engineering, DoS/DDoS Analysis and Burp Suite
   (details: guide6.txt)
   Part 6(A): Use Social Engineering Toolkit (SET) on Kali Linux
       p06_a.txt      -> Topic 1: Social Engineering Toolkit (SET)
@@ -70,7 +58,7 @@ PRACTICAL 6 - Social Engineering, DoS/DDoS Analysis and Burp Suite
   Part 6(C): Use Burp Suite to Inspect and Modify Traffic
       p06_c.txt      -> Topic 1: Burp Suite
 
-PRACTICAL 7 - Web Application Scanning, Session Hijacking and Firewalls
+ 7 - Web Application Scanning, Session Hijacking and Firewalls
   (details: guide7.txt)
   Part 7(A): Perform Web Application Scanning Using OWASP ZAP
       p07_a.txt      -> Topic 1: OWASP ZAP
@@ -83,23 +71,20 @@ PRACTICAL 7 - Web Application Scanning, Session Hijacking and Firewalls
   Part 7(E): Use the Following Tools to Protect Web Servers
       p07_e.txt      -> Topics 1-3: ID Server; Microsoft Baseline Security Analyzer (MBSA); Syhunt Hybrid
 
-PRACTICAL 8 - Web Application Protection and SQL Injection
+ 8 - Web Application Protection and SQL Injection
   (details: guide8.txt)
   Part 8(A): Protect the Web Application Using dotDefender
       p08_a.txt      -> Topic 1: dotDefender
   Part 8(B): Demonstrate the Following Tools to Perform SQL Injection
       p08_b.txt      -> Topics 1-3: Tyrant SQL; Havij; BBQSQL
 
-PRACTICAL 9 - Wireless Hacking and Countermeasures
+ 9 - Wireless Hacking and Countermeasures
   (details: guide9.txt)
   Part 9: Use Aircrack-ng Suite for Wireless Hacking and Countermeasures
       p09.txt        -> Topic 1: Aircrack-ng Suite (with Cupp wordlist generation)
 
-PRACTICAL 10 - Cryptography
+ 10 - Cryptography
   (details: guide10.txt)
   Part 10: Use the Following Tools for Cryptography
       p10.txt        -> Topics 1-4: HashCalc; Advanced Encryption Package; TrueCrypt; CrypTool
 
-================================================================
-Total detail files for Practicals 1-10: 32
-Note: perform all practicals only on your own systems or authorised lab networks.
