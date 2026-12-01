@@ -38,6 +38,19 @@ Steps:
 
 3. BBQSQL
 
+apt update
+apt install git python3 python3-venv python3-pip curl -y
+
+python3 --version
+
+python3 -m pip install uv --break-system-packages
+uv python install 3.12
+
+mkdir -p /root/Desktop
+cd /root/Desktop
+git clone https://github.com/CiscoCXSecurity/bbqsql.git
+cd bbqsql
+
 Description:
 BBQSQL is a blind SQL Injection framework written in Python. It is useful for attacking
 tricky SQL Injection vulnerabilities and is semi-automatic, allowing considerable
